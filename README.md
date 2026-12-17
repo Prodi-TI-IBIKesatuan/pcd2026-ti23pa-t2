@@ -36,8 +36,8 @@ Rincian dataset, format anotasi, dan tautan Drive: [data/README.md](data/README.
 
 | Metode | Jenis | PSNR | SSIM |
 | --- | --- | --- | --- |
-| [isi: nama metode klasik 1] | klasik | [isi] | [isi] |
-| [isi: nama metode klasik 2] | klasik | [isi] | [isi] |
+| Gamma Correction | klasik | 12.050440191086308 | 0.535491628031023 |
+| Retinex SSR | klasik | 15.597826013658258 | 0.5634737794768593 |
 | [isi: nama model] | modern | [isi] | [isi] |
 
 - **Uji ablasi:** [isi: parameter atau langkah yang diubah, dan pengaruhnya pada metrik]
@@ -58,3 +58,6 @@ Tuliskan setiap kode, model, dataset, atau bantuan AI yang dipakai beserta sumbe
 | --- | --- | --- |
 | Dataset LOL (140 pasang foto) | Kaggle, Soumik Rakshit (https://www.kaggle.com/datasets/soumikrakshit/lol-dataset) | Pasangan gelap–terang sebagai data dan referensi |
 | Bantuan AI: Claude (Anthropic) | https://claude.ai | Skrip data dan anotasi, serta draf dokumentasi README |
+| Metode Gamma Correction | https://github.com/Amad-Asif/gamma-correction | Referensi implementasi algoritma Gamma Correction untuk perbaikan pencahayaan citra. |
+| Metode Retinex SSR | https://github.com/AKRISH22/Retinex-Image-Enhancement | Referensi implementasi algoritma Single-Scale Retinex (SSR) untuk peningkatan kualitas citra. |
+| Bantuan AI: ChatGpt (OpenAI) | https://chatgpt.com | Membantu memahami algoritma, menyesuaikan skrip Python, memperbaiki kesalahan program, serta menyusun dokumentasi proyek. |
