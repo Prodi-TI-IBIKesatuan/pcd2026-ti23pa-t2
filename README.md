@@ -38,7 +38,7 @@ Rincian dataset, format anotasi, dan tautan Drive: [data/README.md](data/README.
 | --- | --- | --- | --- |
 | [isi: nama metode klasik 1] | klasik | [isi] | [isi] |
 | [isi: nama metode klasik 2] | klasik | [isi] | [isi] |
-| [isi: nama model] | modern | [isi] | [isi] |
+| Zero-DCE | modern | 14.1174 | 0.5199 |
 
 - **Uji ablasi:** [isi: parameter atau langkah yang diubah, dan pengaruhnya pada metrik]
 - **Kasus gagal:** [isi: minimal 3 contoh dan penyebabnya, gambar di outputs/figures/]
@@ -58,3 +58,5 @@ Tuliskan setiap kode, model, dataset, atau bantuan AI yang dipakai beserta sumbe
 | --- | --- | --- |
 | Dataset LOL (140 pasang foto) | Kaggle, Soumik Rakshit (https://www.kaggle.com/datasets/soumikrakshit/lol-dataset) | Pasangan gelap–terang sebagai data dan referensi |
 | Bantuan AI: Claude (Anthropic) | https://claude.ai | Skrip data dan anotasi, serta draf dokumentasi README |
+| Model Zero-DCE | https://github.com/Li-Chongyi/Zero-DCE | Model pralatih untuk perbaikan citra malam |
+| Bantuan AI: ChatGPT (OpenAI) | https://chatgpt.com | Membantu memahami kode Python, menjelaskan fungsi program, memberikan arahan implementasi, serta membantu proses pemeriksaan dan perbaikan kesalahan kode |
